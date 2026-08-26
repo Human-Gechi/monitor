@@ -29,6 +29,13 @@ python3 cli.py mem              # system-wide memory summary
 python3 cli.py list             # list all running processes
 python3 cli.py process <pid>    # detailed info for one process
 ```
+Running python3 cli.py mem on linux terminal
+<img width="875" height="121" alt="image" src="https://github.com/user-attachments/assets/fc862806-d770-469e-b279-922a382176fb" />
+
+Running python3 cli.py list on linux terminal
+
+<img width="562" height="123" alt="image" src="https://github.com/user-attachments/assets/d23df158-1f26-4945-855f-07960bcd1488" />
+
 
 ### Over the network
 
