@@ -4,7 +4,7 @@ A small Linux process and memory inspector that reads `/proc` directly
 instead of shelling out to `ps`, `top`, or `free`. Includes a TCP
 client/server pair so stats can be queried over the network.
 
-## Why
+## The Why
 
 Most beginner "system monitor" scripts just parse the *output* of
 `ps`/`free`. This project skips that layer and reads the same files the
@@ -74,4 +74,3 @@ No third-party dependencies -- everything uses the Python standard library
 - The socket protocol is intentionally minimal (newline-delimited JSON,
   no auth/TLS) since the goal here is demonstrating socket programming
   fundamentals, not building a production monitoring service.
-"# monitor" 
